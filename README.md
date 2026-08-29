@@ -201,6 +201,8 @@ Chatbot: According to the provided document, Arthur Samuel defined machine learn
 You: exit
 Chatbot: Thanks for chatting! Goodbye!
 ```
+<img width="1092" height="64" alt="image" src="https://github.com/user-attachments/assets/b4aa206a-2f5f-46bc-ac0e-c5f8381c31f5" />
+
 
 ## RESULT:
 A PDF-based question-answering chatbot was successfully designed, implemented, and tested. The chatbot accurately extracts information from the given PDF document and provides context-aware answers to user queries by leveraging LangChain, FAISS, and the Gemini language model.
